@@ -1,0 +1,5 @@
+# Put the backend contents inside your server's /api directory.
+# All API paths such as /api/properties are routed to index.php.
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [QSA,L]
